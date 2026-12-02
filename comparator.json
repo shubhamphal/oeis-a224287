@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "OeisA224287.oeis_a224287",
+    "OeisA224287.exists_minimal_non_multiplicityFree_14",
+    "OeisA224287.multiplicityFree_rect_directSum_fatHook_iff"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}
